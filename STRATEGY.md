@@ -59,3 +59,5 @@ included), best of two runs; cap is 1.92 s per file:
 Most of the fixed ~0.35 s is unpacking the embedded tables
 (base85 decode + lzma decompress of 20.5 MB) and building the rank table;
 search itself ranges from ~0 s (ex1) to ~1.15 s (p5, 371,920 IDA* nodes).
+
+Validated locally before submission.
